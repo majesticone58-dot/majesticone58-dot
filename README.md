@@ -1,39 +1,47 @@
-<h1>Hi, I'm Sharmake! <br/><a href="https://github.com/majesticone58-dot">Programmer</a>, <a href="https://www.linkedin.com/in/sharmake-ismail-a36850432/">Cybersecurity</a></h1>
+<div align="center">
 
-<h2>👨‍💻 Software Development Projects:</h2>
+# Hi, I'm Sharmake Ismail 👋
 
-- <b>Data Structures and Algorithms Practice (AlgoExpert)</b>
-  - [Practicing DS & Algos in Python](https://github.com/joshmadakor1/Algorithms-Practice)
-- <b>Full Stack Web App (React, NodeJS, Azure, and Machine Learning Components)</b>
-  - [Image Analysis Middleware](https://github.com/joshmadakor1/4chan-Image-Analysis-Middleware-C964) <b><i>(Potentially NSFW)</i></b>
-- <b>PowerShell</b>
-  - [Windows EventLog: Failed RDP Logins Source IP to full GeoData Conversion](https://github.com/joshmadakor1/Sentinel-Lab)
-  - [JWipe (Disk Wiping Utility)](https://github.com/joshmadakor1/Jwipe.PowerShell)
-  - [Active Directory Bulk User Creation](https://github.com/joshmadakor1/AD_PS)
-  - [FIM (File Integrity Monitor)](https://github.com/joshmadakor1/PowerShell-Integrity-FIM)
-- <b>C# (.NET Desktop Applications)</b>
-  - [Ransomware Proof of Concept (Encrypter)](https://github.com/joshmadakor1/EncrypterPOC)
-  - [Ransomware Proof of Concept (Decrypter)](https://github.com/joshmadakor1/DecrypterPOC)
-  - [Keylogger with Email Capability](https://github.com/joshmadakor1/Key-Logger-With-Email)
-- <b>Python</b>
-  - [Package Delivery Application (Datastructures and Algorithms Demo)](https://github.com/joshmadakor1/Package-Delivery-Pathfinding-Algorithm)
+### Welcome to my GitHub profile
 
-<h2>📺 Popular YouTube Videos</h2>
+I use this space to share projects, ideas, and the things I am learning while building for the web.
 
-- [How to get into Cybersecurity Starting From Zero](https://www.youtube.com/watch?v=a83ASGn_V_s)
-- [A Day in the Life of a Cybersecurity Analyst](https://www.youtube.com/watch?v=uHy3oM7NnoU)
-- [How to Create a KeyLogger (C#)](https://www.youtube.com/watch?v=N-L9hklSlNk)
-- [Ransomware Demonstration (C#)](https://www.youtube.com/watch?v=OfvdQeh79s0)
-- [Is WGU Legit?](https://www.youtube.com/watch?v=E2MwRWxDBkA)
+<a href="https://github.com/majesticone58-dot"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="https://www.linkedin.com/in/sharmake-ismail-a36850432/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:majesticone58@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
-<h2>🤳 Connect with me:</h2>
+</div>
 
-[<img align="left" alt="Sharmake Ismail | GitHub" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/github.svg" />][github]
+## About me
 
-[<img align="left" alt="Sharmake Ismail | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
+- I enjoy turning ideas into useful, thoughtful digital experiences.
+- I am building my skills through hands-on projects and consistent practice.
+- I like learning in public, improving each project, and connecting with other developers.
 
-[<img align="left" alt="Sharmake Ismail | Email" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/gmail.svg" />][email]
+## What you will find here
 
-[github]: https://github.com/majesticone58-dot
-[linkedin]: https://www.linkedin.com/in/sharmake-ismail-a36850432/
-[email]: mailto:majesticone58@gmail.com
+| Area | Focus |
+| --- | --- |
+| Projects | Experiments, practical builds, and finished work |
+| Learning | New tools, techniques, and better ways to solve problems |
+| Collaboration | Open to thoughtful conversations and new opportunities |
+
+## Tools I work with
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="Visual Studio Code">
+
+</div>
+
+## Let's connect
+
+Whether you want to discuss a project, share an idea, or simply say hello, you can reach me here:
+
+- [GitHub](https://github.com/majesticone58-dot)
+- [LinkedIn](https://www.linkedin.com/in/sharmake-ismail-a36850432/)
+- [Email](mailto:majesticone58@gmail.com)
